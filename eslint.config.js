@@ -67,7 +67,7 @@ export default [
       // TypeScript rules
       "@typescript-eslint/no-unused-vars": [
         "error",
-        { 
+        {
           argsIgnorePattern: "^_",
           varsIgnorePattern: "^_",
         },
