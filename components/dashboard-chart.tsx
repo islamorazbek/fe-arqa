@@ -16,7 +16,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
-interface ChartData {
+export interface ChartData {
   date: string;
   revenue: number;
   orders: number;
